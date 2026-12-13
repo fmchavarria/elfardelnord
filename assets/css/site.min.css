@@ -326,3 +326,6 @@ html {scroll-padding-top:88px}
 .group-form [aria-invalid="true"]{border:2px solid #d88a69!important}
 .group-form .group-test-status{margin:12px 0 0;color:#f4efe5;font-size:13px;line-height:1.5}
 .group-form [hidden]{display:none!important}
+
+/* V6: confirmation and error pages */
+.group-success .eyebrow{letter-spacing:.2em;color:#806744}.group-success .page-code{font-family:'Zilla Slab',Georgia,serif;font-size:clamp(4rem,12vw,8rem);line-height:1;color:#806744;margin:0}.group-success .page-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.group-success .page-languages{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:12px}.group-success .page-languages a{text-decoration:underline;text-underline-offset:4px}.group-success a:focus-visible{outline:2px solid #806744;outline-offset:4px}.group-local-error{color:#ffdbbf;font-size:14px;line-height:1.5;margin:12px 0}.group-success .page-demo{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#806744}.group-success .underlink{display:inline-block;margin-top:4px}
