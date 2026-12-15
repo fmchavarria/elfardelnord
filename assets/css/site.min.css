@@ -329,3 +329,12 @@ html {scroll-padding-top:88px}
 
 /* V6: confirmation and error pages */
 .group-success .eyebrow{letter-spacing:.2em;color:#806744}.group-success .page-code{font-family:'Zilla Slab',Georgia,serif;font-size:clamp(4rem,12vw,8rem);line-height:1;color:#806744;margin:0}.group-success .page-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.group-success .page-languages{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:12px}.group-success .page-languages a{text-decoration:underline;text-underline-offset:4px}.group-success a:focus-visible{outline:2px solid #806744;outline-offset:4px}.group-local-error{color:#ffdbbf;font-size:14px;line-height:1.5;margin:12px 0}.group-success .page-demo{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#806744}.group-success .underlink{display:inline-block;margin-top:4px}
+
+/* Responsive form: contain native date controls, including iOS Safari. */
+.group-form,.group-form .group-fields,.group-form .group-field{min-width:0;max-width:100%}
+.group-form input:not([type=checkbox]),.group-form select,.group-form textarea{box-sizing:border-box;min-width:0;max-width:100%}
+.group-form input[type="date"]{display:block;width:100%;min-width:0;max-width:100%;min-height:46px;-webkit-appearance:none;appearance:none;text-align:left}
+.group-form input[type="date"]::-webkit-date-and-time-value{min-width:0;min-height:1.5em;text-align:left;margin:0}
+.group-form input[type="date"]::-webkit-datetime-edit{min-width:0;padding:0}
+@media(max-width:900px){.groups{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:530px){.group-form .group-fields{grid-template-columns:minmax(0,1fr)}}
